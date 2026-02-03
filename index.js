@@ -10,7 +10,7 @@ app.use(express.urlencoded({extended:false}));
 app.use("/api/products",productRouter);
 
 
-mongoose.connect("mongodb+srv://efraymemad12:Fero1234@mydata.3zodpif.mongodb.net/?appName=myData")
+mongoose.connect("mongodb+srv://<username>:<password>@mydata.3zodpif.mongodb.net/?appName=myData")
 .then(()=>{
     console.log("DB connected")
     app.listen(3000, () => {
